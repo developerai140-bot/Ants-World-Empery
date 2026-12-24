@@ -1,0 +1,6 @@
+{
+  "name": "Ant World Empery",
+  "description": "3D стратегия о муравьиной колонии для мобильных устройств в горизонтальном режиме с динамической погодой, сменой дня и ночи, улучшением комнат, автоматизацией сбора и деревом навыков.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
